@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://c6mgfgs1ys8wj"]
+
+[ext_resource type="Script" uid="uid://dqh0f460dma8b" path="res://Scenes/ChunkNode.gd" id="1_w4244"]
+[ext_resource type="Script" uid="uid://d1bes66e7m1ga" path="res://Scenes/WorldSave.gd" id="2_6hnc0"]
+
+[node name="ChunkNode" type="Node"]
+script = ExtResource("1_w4244")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="."]
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 14
+text = "12:34"
+
+[node name="WorldSave" type="Node" parent="."]
+script = ExtResource("2_6hnc0")
